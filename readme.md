@@ -1,5 +1,11 @@
 # Book for RSTSR project
 
+> **Pre-archive source backup (2026-12-03).** This branch preserves the full
+> `rstsr-book` source tree before the repository is reduced to a redirect. The
+> book now lives in [`rstsr/book`](https://github.com/RESTGroup/rstsr/tree/main/book)
+> and is published at <https://restgroup.github.io/rstsr/>. The archive change
+> is tracked in [#12](https://github.com/RESTGroup/rstsr-book/pull/12).
+
 This is the user document for [RSTSR](https://github.com/RESTGroup/rstsr) project, a rust tensor toolkit.
 
 The current user document corresponds to RSTSR v0.3.5.
