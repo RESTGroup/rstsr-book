@@ -1,17 +1,13 @@
-# Book for RSTSR project
+# RSTSR documentation (moved)
 
-This is the user document for [RSTSR](https://github.com/RESTGroup/rstsr) project, a rust tensor toolkit.
+This repository is archived. The Docusaurus project now lives in the
+[`rstsr` repository](https://github.com/RESTGroup/rstsr/tree/main/book), and the
+documentation is published at <https://restgroup.github.io/rstsr/>.
 
-The current user document corresponds to RSTSR v0.3.5.
+The GitHub Pages site of this repository only redirects old
+`https://restgroup.github.io/rstsr-book/...` links to the corresponding page on
+the new site. The source, issue tracker, and release history are in
+`RESTGroup/rstsr`.
 
-This book is also in early development. Frequent changes will occur.
-
-This document uses [docusaurus](https://github.com/facebook/docusaurus) toolchain.
-- To compile this book for develop, use `npm start` for English, and `npm start -- --locale zh-hans` for simplified Chinese.
-- To generate full site locally, use `npm run build`.
-
-# Usage of other project sources
-
-This project uses some js code and svg resources from [The Rust Programming Language](https://github.com/rust-lang/book).
-
-Most documents of English version, and some of simplified Chinese version, are AI translated with assist of DeepSeek. Some of them have not been double-checked for correctness.
+The documentation content remains licensed under CC BY-SA 4.0 (see
+[`LICENSE`](LICENSE)).
