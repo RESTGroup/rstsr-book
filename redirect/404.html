@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>RSTSR documentation has moved</title>
+  <link rel="canonical" href="https://restgroup.github.io/rstsr/">
+  <meta name="robots" content="noindex">
+  <script>
+    (function () {
+      var prefix = "/rstsr-book";
+      var path = window.location.pathname;
+      if (path === prefix) {
+        path = "/";
+      } else if (path.indexOf(prefix + "/") === 0) {
+        path = path.slice(prefix.length);
+      }
+      var target = "https://restgroup.github.io/rstsr" + path +
+                   window.location.search + window.location.hash;
+      var link = document.getElementById("redirect-link");
+      if (link) {
+        link.href = target;
+      }
+      window.location.replace(target);
+    })();
+  </script>
+</head>
+<body>
+  <p>RSTSR documentation has moved. If you are not redirected, open
+    <a id="redirect-link" href="https://restgroup.github.io/rstsr/">https://restgroup.github.io/rstsr/</a>.
+  </p>
+</body>
+</html>
